@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@shidan/plugin-sdk':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.1.0
+        version: 1.1.0
       react:
         specifier: ^19.1.0
         version: 19.3.1
@@ -332,8 +332,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@shidan/plugin-sdk@1.0.0':
-    resolution: {integrity: sha512-JBrzovgpnBV7snpvd/jWJyl4AjgKWzZL/1XtduR3QtECSWrZ6syupSyTIjnlBGK2XQev4yy85QSIYp6TKXNKdw==, tarball: https://packages.aliyun.com/66d9c7f3c06a2fdac7bc06d2/npm/npm-registry/@shidan/plugin-sdk/-/@shidan/plugin-sdk-1.0.0.tgz}
+  '@shidan/plugin-sdk@1.1.0':
+    resolution: {integrity: sha512-po1GxKTKHoQ9hWDh4yWrWIs8iZ5LIJh5VEPpz9lXdfdgjGZal85RDkv7iaL2gy/HuwYAxi7dPT2XpkWXa7IIag==, tarball: https://packages.aliyun.com/66d9c7f3c06a2fdac7bc06d2/npm/npm-registry/@shidan/plugin-sdk/-/@shidan/plugin-sdk-1.1.0.tgz}
     engines: {node: '>=22.18'}
 
   '@types/estree@1.0.11':
@@ -613,7 +613,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.71.1':
     optional: true
 
-  '@shidan/plugin-sdk@1.0.0': {}
+  '@shidan/plugin-sdk@1.1.0': {}
 
   '@types/estree@1.0.11': {}
 

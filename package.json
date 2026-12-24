@@ -11,7 +11,7 @@
     "validate": "node scripts/validate-package.mjs dist"
   },
   "dependencies": {
-    "@shidan/plugin-sdk": "^1.0.0",
+    "@shidan/plugin-sdk": "^1.1.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
