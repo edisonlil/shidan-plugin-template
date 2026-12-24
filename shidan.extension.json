@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "id": "com.example.my-plugin",
+  "name": "我的插件",
+  "description": "基于 Shidan 插件项目模板创建。",
+  "version": "1.0.0",
+  "engines": { "shidanExtensionApi": "^1.0.0" },
+  "permissions": ["storage"],
+  "background": { "runtime": "javascript", "entry": "background/main.js" },
+  "views": { "index": { "runtime": "isolated-web", "entry": "ui/index.html" } },
+  "contributes": [{ "id": "main", "slot": "chat.sidebar", "title": "我的插件", "view": "index", "when": "session.available" }],
+  "capabilities": {
+    "tools": [{
+      "name": "get_summary",
+      "description": "读取插件示例状态。",
+      "action": "summary",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }]
+  }
+}
